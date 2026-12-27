@@ -1,0 +1,11 @@
+export function meta() {
+  return [{ title: "Note" }];
+}
+
+export default function NotePage() {
+  return (
+    <main>
+      <h1>Note</h1>
+    </main>
+  );
+}
